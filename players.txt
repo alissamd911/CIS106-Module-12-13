@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Fri Jul  3 18:19:32 2026
+
+@author: alissadinsmore
+"""
+
+Judge,0.322
+Ohtani,0.310
+Witt,0.332
+Soto,0.288
+Guerrero,0.323
+Betts,0.289
+Freeman,0.282
+Alvarez,0.308
+Henderson,0.281
+Ramirez,0.279
